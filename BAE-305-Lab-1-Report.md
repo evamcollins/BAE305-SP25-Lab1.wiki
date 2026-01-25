@@ -15,21 +15,72 @@ During the lab, resistors and capacitors were measured and compared to their exp
 
 ## Methods
 
-Resistors were identified and expected values were calculated using color codes and measured with a Fluke Digital Multimeter. The tolerance range for each resistor was calculated. Lead resistance was measured by connecting the positive and common probes together and was subtracted from measured values when applicable.
+**Step 1:**
 
-Capacitors were measured using the capacitance function of the DMM. Both electrolytic and non-electrolytic capacitors were tested to compare measured values with expected values and to observe polarity effects.
+We first identified the expected resistance and tolerance of the four resistors using the resistor color code chart. Then we calculated the expected minimum and maximum resistance values based on the tolerance range. The actual resistance was then measured using a Fluke DMM. The Lead resistance was measured by shorting the DMM probes together, and this value was subtracted from each resistance measurement to improve accuracy.
 
-The DC power supply output voltage was set to several specified values and measured using the DMM. Auxiliary outputs were also measured and compared to their labeled values.
+<img width="312" height="416" alt="RESISTOR 1" src="https://github.com/user-attachments/assets/7be466b5-1d1f-49af-83b7-6bdf066ec4d3" />
 
-A function generator was set to produce a 2 kHz sine wave. The oscilloscope was used to measure amplitude and frequency using four methods: counting screen divisions, using cursors, using automatic measurement features, and using the DMM.
+_Figure 1: Figure 1 shows how the resistor was hooked up to the DMM and the dial setting it was set to. The capacitors were hooked up using the same method._
 
-Photographs of component measurements and instrument setups were recorded and included where applicable.
+
+**Step 2:**
+
+We measured the capacitors using the capacitance function of the DMM. This is the same dial setting as the resistors, but we pressed the yellow button on the DMM, so the values were measured in Farads and not Ohms. Both electrolytic and non-electrolytic capacitors were tested to compare measured values with expected values and to observe polarity effects.
+
+**Step 3:**
+
+The DC power supply was used to generate output voltages of 1.5 V, 7.0 V, and 12.0 V. We measured each voltage using the DMM and compared it to the power supply's display. The auxiliary 3.3/5.0 V and 12 V outputs were also measured and documented.
+
+<img width="312" height="416" alt="DC POWER SUPPLY 1" src="https://github.com/user-attachments/assets/8794ecf0-1dc4-49e0-bc31-d17889a17515" />
+
+_Figure 2: Figure 2 shows how the DMM was used to measure the voltage from the DC power supply._
+
+The leads of the DMM were hooked up to the power supply cables, the output current was set to the minimum, and the voltage was set to the value we were trying to measure. When measuring the auxiliary outputs, the power supply cables were moved to their respective outputs to the right of the main output.
+
+**Step 4:**
+
+We then used a function generator to produce a 2 kHz sine wave at maximum amplitude. The signal was observed using an oscilloscope. We measured the frequency and amplitude using four methods: counting divisions on the oscilloscope screen, using the oscilloscope cursors, using the oscilloscope's automatic measurement features, and measuring frequency with the DMM. 
+
+<img width="312" height="416" alt="FG SETTINGS 2" src="https://github.com/user-attachments/assets/261ee099-4128-4d2f-8ecf-929b614bc349" />
+<img width="312" height="416" alt="FG SETTINGS 1" src="https://github.com/user-attachments/assets/d65ec310-23e5-4eff-bc68-fcaa0a109d46" />
+
+
+_Figure 3-4: These figures show the settings we used on the function generator. The function generator was set to a 2 kHz* sine wave of maximum amplitude. We also adjusted these settings to observe changes in waveform behavior._
+
+_*In the figure, it is set to 1 KHz, but when we measured, it was set to 2 kHz, we just forgot to take the picture_
+
+
+To measure a waveform using the counting squares method, we noted the oscilloscope’s volts/div and time/div settings. The vertical height of the waveform is measured by counting the number of vertical grid divisions from peak to peak and multiplying by the volts/div setting to obtain the amplitude. We then did the same procedure horizontally with the time/div setting to determine the period/frequency.
+
+For the cursor method, we enabled the oscilloscope’s vertical and horizontal cursors through the cursor menu. We placed the vertical cursors at two identical points on consecutive cycles to calculate frequency, while we positioned the horizontal cursors positioned at the top and bottom of the waveform to measure voltage amplitude.
+
+We used the oscilloscope’s automatic measurement function through the measurement menu, where parameters such as frequency, peak-to-peak voltage, and RMS voltage can be selected. The oscilloscope then computes and displays these values directly on the screen in real time. 
+
+To measure the signal with a DMM, the meter is connected in parallel with the oscilloscope input and set to measure frequency or AC voltage as appropriate. 
+
+Pictures of each of these methods are in the results section.
 
 ---
 
 ## Results
 
 ### Resistor Measurements
+
+<img width="280" height="350" alt="RESISTOR 3" src="https://github.com/user-attachments/assets/565d44d1-4708-4f17-b06f-c81bff884f29" /> 
+
+
+<img width="280" height="350" alt="RESISTOR 2" src="https://github.com/user-attachments/assets/87bf67f8-f591-420c-a4c0-bc3983426e62" />
+
+
+<img width="280" height="350" alt="RESISTOR 4" src="https://github.com/user-attachments/assets/0f42731b-2dbf-456f-93fa-a6889b9be8be" />
+
+
+<img width="280" height="350" alt="RESISTOR 1" src="https://github.com/user-attachments/assets/700a1a91-9df4-44c1-9424-87235edb6905" /> 
+
+
+_Figures 1-4: Measured Resistor Values Using the Fluke DMM_
+
 
 | Color Code | Expected Value | Tolerance Range | Measured Value |
 |-----------|---------------|-----------------|----------------|
@@ -42,7 +93,14 @@ Measured lead resistance was 0.2 Ω. After subtracting lead resistance, all resi
 
 ---
 
+
 ### Capacitor Measurements
+
+<img width="624" height="832" alt="CAPACITOR 3" src="https://github.com/user-attachments/assets/3dcf651f-069d-4f97-aa7c-746262d475fb" />
+<img width="624" height="832" alt="CAPACITOR 1" src="https://github.com/user-attachments/assets/18f70299-04b4-488a-93c3-1e909d52e5a5" /> 
+<img width="624" height="832" alt="CAPACITOR 2" src="https://github.com/user-attachments/assets/575fce7a-fa5f-4f45-b3bf-5cf5a4f3de44" />
+<img width="624" height="832" alt="CAPACITOR 4" src="https://github.com/user-attachments/assets/d3cedaa9-415a-4059-9c42-2ae193dcb114" />
+
 
 | Capacitor Description | Expected Value | Measured Value |
 |----------------------|----------------|----------------|
@@ -51,6 +109,7 @@ Measured lead resistance was 0.2 Ω. After subtracting lead resistance, all resi
 | Yellow (box) | 105Z | 1.14 |
 | Yellow (oval) | 22 | 0.32 |
 
+No significant difference was observed when reversing polarity on the electrolytic capacitor during measurement.
 ---
 
 ### DC Power Supply Measurements
@@ -82,18 +141,19 @@ Measured lead resistance was 0.2 Ω. After subtracting lead resistance, all resi
 | Scope Features | 5.61 |
 | Fluke DMM | 7.15 |
 
+Changes in frequency and amplitude resulted in corresponding horizontal and vertical scaling changes on the oscilloscope display.
 ---
 
 ## Discussion
 
-The measured resistor values generally agreed with their expected values once the lead resistance was accounted for. This demonstrates the importance of considering probe and cable resistance when making precision measurements.
+Overall, the instruments showed strong agreement across measurements, with small discrepancies likely due to calibration differences or human error. All resistance measurements fell within tolerance after accounting for lead resistance. This helped demonstrate the importance of minimizing systematic error. Some capacitor measurements showed slight variation from expected values, especially for the smaller capacitors. Polarity did not significantly affect electrolytic capacitor readings. 
 
-Capacitor measurements showed variation from expected values, especially for smaller capacitors. This could be due to instrument resolution limits and inherent component tolerances. Polarity did not affect the measured value of the electrolytic capacitor.
+The DC power supply outputs closely matched both the expected values and the DMM readings, confirming we set up our equipment correctly. The four methods for oscilloscope measurements mostly produced similar frequency and amplitude waves, with the oscilloscope's automatic measurement feature providing the most consistent results. However, the DMM measurement differed because the DMM measures RMS voltage and is not designed to measure waveform amplitude directly.
 
-Oscilloscope measurements of the function generator output were consistent across visual methods. The DMM measurement differed because the DMM measures RMS voltage and is not designed to measure waveform amplitude directly.
+When we increased the frequency on the function generator, the waveform on the oscilloscope became horizontally compressed, causing more cycles to appear within the same time window, while decreasing the frequency spreads the waveform out across the screen. Increasing the amplitude causes the wave to grow vertically, while decreasing the amplitude reduces the vertical height of the signal.
 
 ---
 
 ## Conclusion
 
-This lab provided hands-on experience with essential electronic test equipment and demonstrated how instrument limitations and measurement methods affect results. The measured component values largely agreed with expected values and tolerances, confirming correct instrument operation. Understanding how to properly use and interpret measurements from multiple instruments is a critical engineering skill.
+This lab provided hands-on experience with essential electronic test equipment and demonstrated how instrument limitations and measurement methods affect results. The measured component values largely agreed with expected values and tolerances, confirming correct instrument operation. At first, we struggled with setting up some of the equipment and getting the proper readings. However, after some help and demonstrations, we were able to successfully obtain all the results we needed. After this lab, we feel confident in understanding and using all the equipment in this lab.Understanding how to properly use and interpret measurements from multiple instruments is a critical engineering skill.
