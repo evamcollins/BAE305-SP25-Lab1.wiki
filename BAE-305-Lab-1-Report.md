@@ -67,16 +67,10 @@ Pictures of each of these methods are in the results section.
 
 ### Resistor Measurements
 
-<img width="250" height="350" alt="RESISTOR 3" src="https://github.com/user-attachments/assets/565d44d1-4708-4f17-b06f-c81bff884f29" /> 
-
-
-<img width="250" height="350" alt="RESISTOR 2" src="https://github.com/user-attachments/assets/87bf67f8-f591-420c-a4c0-bc3983426e62" />
-
-
-<img width="250" height="350" alt="RESISTOR 4" src="https://github.com/user-attachments/assets/0f42731b-2dbf-456f-93fa-a6889b9be8be" />
-
-
-<img width="250" height="350" alt="RESISTOR 1" src="https://github.com/user-attachments/assets/700a1a91-9df4-44c1-9424-87235edb6905" /> 
+<img width="200" height="300" alt="RESISTOR 3" src="https://github.com/user-attachments/assets/565d44d1-4708-4f17-b06f-c81bff884f29" /> 
+<img width="200" height="300" alt="RESISTOR 2" src="https://github.com/user-attachments/assets/87bf67f8-f591-420c-a4c0-bc3983426e62" />
+<img width="200" height="300" alt="RESISTOR 4" src="https://github.com/user-attachments/assets/0f42731b-2dbf-456f-93fa-a6889b9be8be" />
+<img width="200" height="300" alt="RESISTOR 1" src="https://github.com/user-attachments/assets/700a1a91-9df4-44c1-9424-87235edb6905" /> 
 
 
 _Figures 5-8: Measured Resistor Values Using the Fluke DMM_
@@ -96,10 +90,10 @@ Measured lead resistance was 0.2 Ω. After subtracting lead resistance, all resi
 
 ### Capacitor Measurements
 
-<img width="250" height="350" alt="CAPACITOR 3" src="https://github.com/user-attachments/assets/3dcf651f-069d-4f97-aa7c-746262d475fb" />
-<img width="250" height="350" alt="CAPACITOR 1" src="https://github.com/user-attachments/assets/18f70299-04b4-488a-93c3-1e909d52e5a5" /> 
-<img width="250" height="350" alt="CAPACITOR 2" src="https://github.com/user-attachments/assets/575fce7a-fa5f-4f45-b3bf-5cf5a4f3de44" />
-<img width="250" height="350" alt="CAPACITOR 4" src="https://github.com/user-attachments/assets/d3cedaa9-415a-4059-9c42-2ae193dcb114" />
+<img width="200" height="300" alt="CAPACITOR 3" src="https://github.com/user-attachments/assets/3dcf651f-069d-4f97-aa7c-746262d475fb" />
+<img width="200" height="300" alt="CAPACITOR 1" src="https://github.com/user-attachments/assets/18f70299-04b4-488a-93c3-1e909d52e5a5" /> 
+<img width="200" height="300" alt="CAPACITOR 2" src="https://github.com/user-attachments/assets/575fce7a-fa5f-4f45-b3bf-5cf5a4f3de44" />
+<img width="200" height="300" alt="CAPACITOR 4" src="https://github.com/user-attachments/assets/d3cedaa9-415a-4059-9c42-2ae193dcb114" />
 
 _Figures 9-12: Measured Capacitor Values using the Fluke DMM_
 
@@ -115,9 +109,9 @@ No significant difference was observed when reversing polarity on the electrolyt
 
 ### DC Power Supply Measurements
 
-<img width="312" height="416" alt="DC POWER SUPPLY 2" src="https://github.com/user-attachments/assets/bc1672f4-0fc3-415f-90cb-fa7625c13d23" />
-<img width="312" height="416" alt="DC POWER SUPPLY 3" src="https://github.com/user-attachments/assets/8aac7aec-46af-4001-ad56-4750b4a2dcab" />
-<img width="312" height="416" alt="DC POWER SUPPLY 1" src="https://github.com/user-attachments/assets/009e5268-bdbb-4ad9-806e-ed651d79f4fe" />
+<img width="250" height="380" alt="DC POWER SUPPLY 2" src="https://github.com/user-attachments/assets/bc1672f4-0fc3-415f-90cb-fa7625c13d23" />
+<img width="250" height="380" alt="DC POWER SUPPLY 3" src="https://github.com/user-attachments/assets/8aac7aec-46af-4001-ad56-4750b4a2dcab" />
+<img width="250" height="380" alt="DC POWER SUPPLY 1" src="https://github.com/user-attachments/assets/009e5268-bdbb-4ad9-806e-ed651d79f4fe" />
 
 _Figures 13-15: DC Power Supply Voltage Measurements_
 
@@ -131,8 +125,8 @@ _Figures 13-15: DC Power Supply Voltage Measurements_
 
 ### Auxiliary Outputs
 
-<img width="312" height="416" alt="AUXILLARY INPUT 2" src="https://github.com/user-attachments/assets/ff3d7c69-8848-4229-9e4f-05c0d057c397" />
-<img width="312" height="416" alt="AUXILLARY INPUT 1" src="https://github.com/user-attachments/assets/626c91f2-23ce-4bb3-86dd-2c5a3ab2c1b9" />
+<img width="250" height="380" alt="AUXILLARY INPUT 2" src="https://github.com/user-attachments/assets/ff3d7c69-8848-4229-9e4f-05c0d057c397" />
+<img width="250" height="380" alt="AUXILLARY INPUT 1" src="https://github.com/user-attachments/assets/626c91f2-23ce-4bb3-86dd-2c5a3ab2c1b9" />
 
 _Figures 16-17: Auxiliary Output Voltage Measurements_
 
