@@ -141,12 +141,26 @@ _Figures 16-17: Auxiliary Output Voltage Measurements_
 
 ### Function Generator / Oscilloscope Measurements
 
-| Measurement Method | Voltage (V) |
-|-------------------|-------------|
-| Counting Squares | 5.00 |
-| Cursors | 5.00 |
-| Scope Features | 5.61 |
-| Fluke DMM | 7.15 |
+<img width="312" height="234" alt="Cursor Oscilloscope 1" src="https://github.com/user-attachments/assets/28baadd9-b023-41ef-83d0-f9dab7d442bf" />
+<img width="312" height="234" alt="Cursor Oscilloscope 2" src="https://github.com/user-attachments/assets/b6d0d89c-9723-48f8-a765-f61d3b8c08b0" />
+
+Figures 18-19: Values Obtained by the Cursor Method
+
+<img width="312" height="234" alt="Measure Oscilloscope" src="https://github.com/user-attachments/assets/57f31efe-aaa7-470d-a581-dee0ac945cff" />
+
+Figure 20: Values Obtained by the Measure Method
+
+<img width="312" height="412" alt="DMM OSCILLOSCOPE" src="https://github.com/user-attachments/assets/774401cf-e59f-4881-9d33-62790dda9af3" />
+
+Figure 21: Value Obtained by the DMM Method
+
+
+| Measurement Method | Amplitude (V) | Frequency (kHz) |
+|-------------------|-------------|-------------|
+| Counting Squares | 10.00 | 2.00 |
+| Cursors | 10.00 | 2.00 |
+| Measurement Features | 10.20 | 2.075 |
+| Fluke DMM | 7.15 | N/A |
 
 Changes in frequency and amplitude resulted in corresponding horizontal and vertical scaling changes on the oscilloscope display.
 ---
@@ -163,4 +177,4 @@ When we increased the frequency on the function generator, the waveform on the o
 
 ## Conclusion
 
-This lab provided hands-on experience with essential electronic test equipment and demonstrated how instrument limitations and measurement methods affect results. The measured component values largely agreed with expected values and tolerances, confirming correct instrument operation. At first, we struggled with setting up some of the equipment and getting the proper readings. However, after some help and demonstrations, we were able to successfully obtain all the results we needed. After this lab, we feel confident in understanding and using all the equipment in this lab.Understanding how to properly use and interpret measurements from multiple instruments is a critical engineering skill.
+This lab provided hands-on experience with essential electronic test equipment and demonstrated how instrument limitations and measurement methods affect results. The measured component values largely agreed with expected values and tolerances, confirming correct instrument operation. At first, we struggled with setting up some of the equipment and getting the proper readings. However, after some help and demonstrations, we were able to successfully obtain all the results we needed. We made a few small mistakes, but after this lab, we feel confident in understanding and using all the equipment in this lab. Understanding how to properly use and interpret measurements from multiple instruments is a critical engineering skill.
