@@ -55,9 +55,9 @@ To measure a waveform using the counting squares method, we noted the oscillosco
 
 For the cursor method, we enabled the oscilloscope’s vertical and horizontal cursors through the cursor menu. We placed the vertical cursors at two identical points on consecutive cycles to calculate frequency, while we positioned the horizontal cursors positioned at the top and bottom of the waveform to measure voltage amplitude.
 
-We used the oscilloscope’s automatic measurement function through the measurement menu, where parameters such as frequency, peak-to-peak voltage, and RMS voltage can be selected. The oscilloscope then computes and displays these values directly on the screen in real time. 
+We then used the oscilloscope’s automatic measurement function through the measurement menu, where parameters such as frequency, peak-to-peak voltage, and period can be selected. The oscilloscope then computes and displays these values directly on the screen. 
 
-To measure the signal with a DMM, the meter is connected in parallel with the oscilloscope input and set to measure frequency or AC voltage as appropriate. 
+To measure the signal with a DMM, the meter is connected in parallel with the oscilloscope input and set to measure AC voltage. 
 
 Pictures of each of these methods are in the results section.
 
@@ -99,10 +99,10 @@ _Figures 9-12: Measured Capacitor Values using the Fluke DMM_
 
 | Capacitor Description | Expected Value | Measured Value |
 |----------------------|----------------|----------------|
-| Blue (large electrolytic) | 100 | 105.4 |
-| Blue (small) | 103 | 10.4 |
-| Yellow (box) | 105Z | 1.14 |
-| Yellow (oval) | 22 | 0.32 |
+| Blue (large electrolytic) | 100 μF | 105.5 μF|
+| Blue (small) | 10.3 nF | 10.4 nF |
+| Yellow (box) | 1.05 μF | 1.15 μF |
+| Yellow (oval) | 0.22nF | 0.32 nF |
 
 No significant difference was observed when reversing polarity on the electrolytic capacitor during measurement.
 ---
@@ -119,7 +119,7 @@ _Figures 13-15: DC Power Supply Voltage Measurements_
 |-----------------|----------------------|
 | 1.5 | 1.46 |
 | 7.0 | 6.98 |
-| 12.0 | 11.99 |
+| 12.0 | 11.98 |
 
 ---
 
@@ -133,7 +133,7 @@ _Figures 16-17: Auxiliary Output Voltage Measurements_
 
 | Output (V) | Expected (V) | Measured (V) |
 |-----------|---------------|---------------|
-| 12 | 12.0 | 11.98 |
+| 12 | 12.0 | 11.99 |
 | 5.0 | 5.0 | 5.174 |
 | 3.3 | 3.3 | 3.394 |
 
@@ -144,15 +144,15 @@ _Figures 16-17: Auxiliary Output Voltage Measurements_
 <img width="312" height="234" alt="Cursor Oscilloscope 1" src="https://github.com/user-attachments/assets/28baadd9-b023-41ef-83d0-f9dab7d442bf" />
 <img width="312" height="234" alt="Cursor Oscilloscope 2" src="https://github.com/user-attachments/assets/b6d0d89c-9723-48f8-a765-f61d3b8c08b0" />
 
-Figures 18-19: Values Obtained by the Cursor Method
+_Figures 18-19: Values Obtained by the Cursor Method_
 
 <img width="312" height="234" alt="Measure Oscilloscope" src="https://github.com/user-attachments/assets/57f31efe-aaa7-470d-a581-dee0ac945cff" />
 
-Figure 20: Values Obtained by the Measure Method
+_Figure 20: Values Obtained by the Measure Method_
 
 <img width="312" height="412" alt="DMM OSCILLOSCOPE" src="https://github.com/user-attachments/assets/774401cf-e59f-4881-9d33-62790dda9af3" />
 
-Figure 21: Value Obtained by the DMM Method
+_Figure 21: Value Obtained by the DMM Method_
 
 
 | Measurement Method | Amplitude (V) | Frequency (kHz) |
@@ -162,8 +162,9 @@ Figure 21: Value Obtained by the DMM Method
 | Measurement Features | 10.20 | 2.075 |
 | Fluke DMM | 7.15 | N/A |
 
+
+===
 Changes in frequency and amplitude resulted in corresponding horizontal and vertical scaling changes on the oscilloscope display.
----
 
 ## Discussion
 
