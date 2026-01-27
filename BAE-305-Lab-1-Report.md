@@ -104,7 +104,9 @@ _Figures 9-12: Measured Capacitor Values using the Fluke DMM_
 | Yellow (box) | 1.05 μF | 1.15 μF |
 | Yellow (oval) | 0.22nF | 0.32 nF |
 
+
 No significant difference was observed when reversing polarity on the electrolytic capacitor during measurement.
+
 ---
 
 ### DC Power Supply Measurements
