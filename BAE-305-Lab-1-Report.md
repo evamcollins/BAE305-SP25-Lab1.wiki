@@ -162,9 +162,9 @@ _Figure 21: Value Obtained by the DMM Method_
 | Measurement Features | 10.20 | 2.075 |
 | Fluke DMM | 7.15 | N/A |
 
-
-===
 Changes in frequency and amplitude resulted in corresponding horizontal and vertical scaling changes on the oscilloscope display.
+
+---
 
 ## Discussion
 
